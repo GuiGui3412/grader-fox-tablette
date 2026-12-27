@@ -1,6 +1,6 @@
-# Grader Fox 160.16 : écran sur tablette
+# Grader Fox160 : écran sur tablette
 
-Commandes et affichages de la niveleuse **Grader Fox 160.16**, mod pour Dirt Town, sur une tablette. *English below.*
+Commandes et affichages de la niveleuse **Grader Fox160**, mod pour Dirt Town, sur une tablette. *English below.*
 
 ### [⬇ Télécharger la tablette / Download](https://github.com/GuiGui3412/grader-fox-tablette/releases/latest/download/GraderFox_tablette.zip)
 
@@ -8,7 +8,7 @@ Commandes et affichages de la niveleuse **Grader Fox 160.16**, mod pour Dirt Tow
 
 ## En français
 
-**Il faut** le mod [Grader Fox 160.16](https://steamcommunity.com/sharedfiles/filedetails/?id=3863834320), un PC sous Windows avec [Python 3.11 ou plus](https://www.python.org/downloads/), et une tablette sur le même Wi-Fi.
+**Il faut** le mod [Grader Fox160](https://steamcommunity.com/sharedfiles/filedetails/?id=3863834320), un PC sous Windows avec [Python 3.11 ou plus](https://www.python.org/downloads/), et une tablette sur le même Wi-Fi.
 
 1. Décompresse tout le dossier sur le PC.
 2. Sur une tablette Android 8 ou plus, installe `GraderFox.apk` (Android demande une autorisation, car l'appli ne vient pas du Play Store). Sans l'appli, un navigateur suffit.
@@ -21,7 +21,7 @@ Le logiciel lit le journal du jeu et appuie sur les touches du jeu à ta place. 
 
 ## In English
 
-**You need** the [Grader Fox 160.16](https://steamcommunity.com/sharedfiles/filedetails/?id=3863834320) mod, a Windows PC with [Python 3.11 or newer](https://www.python.org/downloads/), and a tablet on the same Wi-Fi.
+**You need** the [Grader Fox160](https://steamcommunity.com/sharedfiles/filedetails/?id=3863834320) mod, a Windows PC with [Python 3.11 or newer](https://www.python.org/downloads/), and a tablet on the same Wi-Fi.
 
 1. Unzip the whole folder on the PC.
 2. On an Android 8+ tablet, install `GraderFox.apk` (Android asks for permission, as it is not from the Play Store). A web browser works too.
