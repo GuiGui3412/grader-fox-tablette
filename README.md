@@ -31,3 +31,7 @@ Le logiciel lit le journal du jeu et appuie sur les touches du jeu à ta place. 
 The program reads the game's log and presses the game's keys for you. It sends nothing to the Internet. Allow it through the firewall on private networks only.
 
 **Limits:** tried on one PC only, not yet in multiplayer. The mod's keys must be the default ones. The screen is in French. The horn sends the F13 key, to be set in the game's controls.
+
+---
+
+© GuiGui3412, tous droits réservés. Usage personnel ; merci de ne pas modifier ni republier ces fichiers. / All rights reserved. Personal use; please do not modify or re-upload these files.
