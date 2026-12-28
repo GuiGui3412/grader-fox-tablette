@@ -33,9 +33,11 @@ Sur Android et iPad, touche simplement le bouton plein écran.
 
 **La page ne s'ouvre pas ?** Vérifie que les deux appareils sont sur le même Wi-Fi, que le réseau du PC est réglé sur « privé » et que le pare-feu est accepté. **Les boutons ne font rien ?** Clique dans la fenêtre du jeu.
 
-Le logiciel lit le journal du jeu et appuie sur les touches du jeu à ta place, même si tu les as changées. Il n'envoie rien sur Internet.
+**Accessoires arrière :** le bon se monte même si d'autres mods ajoutent les leurs à la roue du jeu. Ne touche pas à la souris pendant le changement.
 
-**Limites :** pas encore essayé en multijoueur. L'écran de la tablette et du téléphone est en français. Une commande sans touche de clavier dans le jeu ne peut pas être envoyée. Le klaxon envoie la touche F13, à régler dans les commandes du jeu.
+Le logiciel lit le journal du jeu et la liste de ses mods. Il appuie sur les touches du jeu à ta place, même si tu les as changées, et bouge la souris dans la roue des accessoires. Il n'envoie rien sur Internet.
+
+**Limites :** pas encore essayé en multijoueur ; chez un autre joueur, un mauvais accessoire peut se monter au premier essai. L'écran de la tablette et du téléphone est en français. Une commande sans touche de clavier dans le jeu ne peut pas être envoyée. Le klaxon envoie la touche F13, à régler dans les commandes du jeu.
 
 ## In English
 
@@ -64,9 +66,11 @@ On Android and iPad, just tap the full screen button.
 
 **Page won't open?** Check that both devices are on the same Wi-Fi, the PC's network is set to "private" and the firewall was allowed. **Buttons do nothing?** Click in the game window.
 
-The program reads the game's log and presses the game's keys for you, even if you changed them. It sends nothing to the Internet.
+**Rear attachments:** the right one goes on even when other mods add theirs to the game's wheel. Leave the mouse alone during the change.
 
-**Limits:** not yet tried in multiplayer. The tablet and phone screen is in French. A control with no keyboard key in the game cannot be sent. The horn sends the F13 key, to be set in the game's controls.
+The program reads the game's log and its list of mods. It presses the game's keys for you, even if you changed them, and moves the mouse in the attachment wheel. It sends nothing to the Internet.
+
+**Limits:** not yet tried in multiplayer; in another player's game, a wrong attachment may go on at the first try. The tablet and phone screen is in French. A control with no keyboard key in the game cannot be sent. The horn sends the F13 key, to be set in the game's controls.
 
 ---
 
