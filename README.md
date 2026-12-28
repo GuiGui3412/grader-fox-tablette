@@ -16,6 +16,8 @@ Commandes et affichages de la niveleuse **Grader Fox160**, mod pour Dirt Town, s
 
 Au premier lancement, Windows affiche « Windows a protégé votre ordinateur », car le programme n'est pas signé : clique sur **Informations complémentaires**, puis **Exécuter quand même**. Pour le pare-feu, accepte les **réseaux privés** seulement.
 
+**Langue :** français ou anglais. Le logiciel prend celle de Windows ; deux boutons, en haut de sa fenêtre, permettent d'en changer. La tablette et le téléphone suivent aussitôt.
+
 ### Plein écran sur iPhone
 
 L'iPhone ne permet pas le plein écran avec un simple bouton. À faire une seule fois :
@@ -37,7 +39,7 @@ Sur Android et iPad, touche simplement le bouton plein écran.
 
 Le logiciel lit le journal du jeu et la liste de ses mods. Il appuie sur les touches du jeu à ta place, même si tu les as changées, et bouge la souris dans la roue des accessoires. Il n'envoie rien sur Internet.
 
-**Limites :** pas encore essayé en multijoueur ; chez un autre joueur, un mauvais accessoire peut se monter au premier essai. L'écran de la tablette et du téléphone est en français. Une commande sans touche de clavier dans le jeu ne peut pas être envoyée. Le klaxon envoie la touche F13, à régler dans les commandes du jeu.
+**Limites :** pas encore essayé en multijoueur ; chez un autre joueur, un mauvais accessoire peut se monter au premier essai. Une commande sans touche de clavier dans le jeu ne peut pas être envoyée. Le klaxon envoie la touche F13, à régler dans les commandes du jeu.
 
 ## In English
 
@@ -48,6 +50,8 @@ Le logiciel lit le journal du jeu et la liste de ses mods. Il appuie sur les tou
 3. **Play**: get in the grader, start the engine and keep the game in front.
 
 On first launch Windows says "Windows protected your PC", because the program is not signed: click **More info**, then **Run anyway**. For the firewall, allow **private networks** only.
+
+**Language:** English or French. The program uses the language of Windows; two buttons at the top of its window let you change it. The tablet and phone follow at once.
 
 ### Full screen on iPhone
 
@@ -70,7 +74,7 @@ On Android and iPad, just tap the full screen button.
 
 The program reads the game's log and its list of mods. It presses the game's keys for you, even if you changed them, and moves the mouse in the attachment wheel. It sends nothing to the Internet.
 
-**Limits:** not yet tried in multiplayer; in another player's game, a wrong attachment may go on at the first try. The tablet and phone screen is in French. A control with no keyboard key in the game cannot be sent. The horn sends the F13 key, to be set in the game's controls.
+**Limits:** not yet tried in multiplayer; in another player's game, a wrong attachment may go on at the first try. A control with no keyboard key in the game cannot be sent. The horn sends the F13 key, to be set in the game's controls.
 
 ---
 
